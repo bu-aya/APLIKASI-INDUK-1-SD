@@ -356,7 +356,7 @@
 
             const getSubjectsForYear = (year) => {
                 const baseSubjects = ['PAI', 'PPKN', 'B.Indo', 'MTK', 'SBDP', 'PJOK', 'B.Sunda', 'B.Inggris'];
-                const oldYears = ['2019/2020', '2020/2021', '2021/2022', '2022/2023', '2023/2024'];
+                const oldYears = ['2016/2017', '2017/2018', '2018/2019', '2019/2020', '2020/2021', '2021/2022', '2022/2023', '2023/2024'];
                 if (oldYears.includes(year)) {
                     return [...baseSubjects, 'IPA', 'IPS'];
                 } else {
@@ -867,7 +867,7 @@
                                     <div>
                                         <select value={studentFilterStatus} onChange={(e) => setStudentFilterStatus(e.target.value)} className="w-full bg-slate-50 border border-slate-200 px-4 py-2.5 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-annihayah-500 focus:bg-white">
                                             <option value="Semua">Semua Status</option>
-                                            <option value="Aktif">Aktif</option>
+                                            <option value="Aktif">Aktif</option>f
                                             <option value="Lulus">Lulus (Alumni)</option>
                                             <option value="Mutasi Masuk">Mutasi Masuk</option>
                                             <option value="Mutasi Keluar">Mutasi Keluar</option>
